@@ -1,0 +1,8 @@
+{
+  "name": "Remix Үш топқа бөлу ойыны",
+  "description": "15 оқушыны есім енгізбей-ақ 3 топқа бөлетін, әр топта 5 оқушыдан кейін автоматты шектеу қоятын интерактивті тақта ойыны.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
